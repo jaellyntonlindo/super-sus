@@ -155,3 +155,11 @@ telas {
 .tela img {
     border-radius: 15px;
 }
+
+footer {
+    backgrouund-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    mardin-top
+}
